@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" class="scroll-smooth">
+<head>
+    <meta name="google-site-verification" content="iA6Rijkbw92FJt4M7ZOlRRJ_wbs_VuCU7xh77_vDN2k" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#050505" media="(prefers-color-scheme: light)">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin>
+    <link rel="dns-prefetch" href="https://lh3.googleusercontent.com">
+
+    <title>ייצוג בבתי הדין הרבניים | הרב אלדר לוי - דיין מוסמך וטוען רבני</title>
+    <meta name="description" content="ייצוג מקצועי ומנצח בדיני משפחה והליכי גירושין מורכבים. הרב אלדר לוי - דיין וטוען רבני מומחה, מציע שירותי ייצוג בבתי הדין, משמורת, חלוקת רכוש, דיני ממונות ובוררות הלכתית. קבעו פגישת ייעוץ.">
+    <meta name="keywords" content="ייצוג בהליכי גירושין, טוען רבני מומחה, בוררות, בורר הלכתי, דיני ממונות, ייצוג בדיני משפחה, הליך גירושין, עורך דין גירושין, טוען רבני מומלץ, ייצוג בבית דין רבני, משמורת ילדים, חלוקת רכוש, תביעת כתובה, בירור יוחסין, הרב אלדר לוי">
+    <meta name="author" content="הרב אלדר לוי">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://my-rabbinic-website.github.io/eldarlevi-dayan-rabbinic-site/">
+    <link rel="alternate" hreflang="he-IL" href="https://my-rabbinic-website.github.io/eldarlevi-dayan-rabbinic-site/">
+
+    <meta name="geo.region" content="IL-D" />
+    <meta name="geo.placename" content="Netivot" />
+    <meta name="geo.position" content="31.4167;34.5833" />
+    <meta name="ICBM" content="31.4167, 34.5833" />
+
+    <link rel="icon" href="https://lh3.googleusercontent.com/a/ACg8ocJ7REA2K7ynuPms-F1oiXScY1BcZdYT3sO2jgrcN2oTowvxmH1j=s270-c-no" sizes="32x32" />
+    <link rel="icon" href="https://lh3.googleusercontent.com/a/ACg8ocJ7REA2K7ynuPms-F1oiXScY1BcZdYT3sO2jgrcN2oTowvxmH1j=s270-c-no" sizes="192x192" />
+    <link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/a/ACg8ocJ7REA2K7ynuPms-F1oiXScY1BcZdYT3sO2jgrcN2oTowvxmH1j=s270-c-no" />
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://my-rabbinic-website.github.io/eldarlevi-dayan-rabbinic-site/">
+    <meta property="og:title" content="הרב אלדר לוי | דיין וטוען רבני - בוררות וייצוג בדיני משפחה">
+    <meta property="og:description" content="ייצוג אסטרטגי ומנצח בבתי הדין הרבניים. מומחיות מקיפה בדיני משפחה, הליכי גירושין מורכבים, ירושות ודיני ממונות (בוררות).">
+    <meta property="og:image" content="https://lh3.googleusercontent.com/a/ACg8ocJ7REA2K7ynuPms-F1oiXScY1BcZdYT3sO2jgrcN2oTowvxmH1j=s270-c-no">
+    <meta property="og:locale" content="he_IL">
+    <meta property="og:site_name" content="הרב אלדר לוי - דיין מוסמך וטו''ר מומחה">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/סייוע-מייצגים">
+    <meta name="twitter:title" content="הרב אלדר לוי | דיין וטוען רבני - בוררות וייצוג בדיני משפחה">
+    <meta name="twitter:description" content="ייצוג אסטרטגי ומנצח בבתי הדין הרבניים. מומחיות מקיפה בדיני משפחה, הליכי גירושין מורכבים ובוררות ממונות.">
+    <meta name="twitter:image" content="https://lh3.googleusercontent.com/a/ACg8ocJ7REA2K7ynuPms-F1oiXScY1BcZdYT3sO2jgrcN2oTowvxmH1j=s270-c-no">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/#website",
+      "url": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/סייוע-מייצגים",
+      "name": "הרב אלדר לוי - דיין מוסמך וטוען רבני | סיוע וייעוץ לעורכי דין בדיני משפחה",
+      "publisher": { "@id": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/#legalservice" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/#person",
+      "name": "הרב אלדר לוי",
+      "jobTitle": "טוען רבני, דיין מוסמך ויועץ הלכתי-משפטי לעורכי דין",
+      "url": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/",
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocJ7REA2K7ynuPms-F1oiXScY1BcZdYT3sO2jgrcN2oTowvxmH1j=s270-c-no",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "נתיבות",
+        "addressCountry": "IL"
+      },
+      "knowsAbout": [
+        "סיוע לעורכי דין בבתי הדין הרבניים",
+        "ייעוץ אסטרטגי לעורכי דין בדיני משפחה",
+        "חוות דעת הלכתיות לעורכי דין",
+        "דיני משפחה וגירושין",
+        "חלוקת רכוש וכתובה",
+        "משמורת ילדים",
+        "בוררות הלכתית ועסקית"
+      ]
+    },
+    {
+      "@type": ["LegalService", "Attorney"],
+      "@id": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/#legalservice",
+      "name": "הרב אלדר לוי - טוען רבני ודיין | ייעוץ וסיוע לעורכי דין בדיני משפחה במרכז",
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocJ7REA2K7ynuPms-F1oiXScY1BcZdYT3sO2jgrcN2oTowvxmH1j=s270-c-no",
+      "url": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/",
+      "telephone": "+972-52-8219928",
+      "email": "tifarteha@gmail.com",
+      "priceRange": "₪₪",
+      "currenciesAccepted": "ILS",
+      "paymentAccepted": "מזומן, כרטיס אשראי, העברה בנקאית",
+      "description": "סיוע מקצועי, ייעוץ אסטרטגי וחוות דעת הלכתיות לעורכי דין בדיני משפחה וגירושין בבתי הדין הרבניים באזור המרכז, תל אביב, גוש דן והדרום.",
+      "founder": { "@id": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/#person" },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+972-52-8219928",
+        "contactType": "customer service",
+        "availableLanguage": ["Hebrew"]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "יצחק שמיר 15",
+        "addressLocality": "נתיבות",
+        "addressRegion": "מחוז הדרום",
+        "postalCode": "8776100",
+        "addressCountry": "IL"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.416667,
+        "longitude": 34.583333
+      },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "מחוז המרכז" },
+        { "@type": "AdministrativeArea", "name": "מחוז תל אביב" },
+        { "@type": "City", "name": "תל אביב-יפו" },
+        { "@type": "City", "name": "ראשון לציון" },
+        { "@type": "City", "name": "פתח תקווה" },
+        { "@type": "City", "name": "רמת גן" },
+        { "@type": "City", "name": "בני ברק" },
+        { "@type": "City", "name": "חולון" },
+        { "@type": "City", "name": "הרצליה" },
+        { "@type": "City", "name": "כפר סבא" },
+        { "@type": "City", "name": "נתניה" },
+        { "@type": "City", "name": "מודיעין" },
+        { "@type": "City", "name": "רחובות" },
+        { "@type": "City", "name": "גבעתיים" }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "08:00",
+          "closes": "21:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "11698"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "שירותים וסיוע משפטי לעורכי דין ולפרטיים",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "סיוע וליווי לעורכי דין בבתי הדין הרבניים",
+              "description": "ייעוץ אסטרטגי, ניסוח טענות הלכתיות וסיוע מקצועי לעורכי דין לענייני משפחה המנהלים תיקים בבית הדין הרבני באזור המרכז."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "חוות דעת הלכתיות-משפטיות לעורכי דין",
+              "description": "כתיבת חוות דעת מומחה בדגש על תביעות כתובה, מרוץ הסמכויות וסוגיות סבוכות בדיני משפחה."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "ייצוג וליווי בתיקי גירושין ומשפחה",
+              "description": "ייצוג משפטי-הלכתי מקיף בהליכי גירושין, חלוקת רכוש, משמורת ודיני ממונות."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/#breadcrumb",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ראשי - סיוע לעורכי דין בדיני משפחה וייצוג בבית הדין הרבני",
+        "item": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/"
+      }]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "כיצד טוען רבני מסייע לעורכי דין לענייני משפחה באזור המרכז?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "טוען רבני מעניק לעורכי דין גיבוי הלכתי-אסטרטגי בניהול תיקים בבית הדין הרבני, ניסוח סיכומים וטענות הלכתיות, ובניית אסטרטגיה המשלבת בין המשפט האזרחי להלכה."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "האם ניתן להזמין חוות דעת הלכתית לבית משפט או לבית דין רבני?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "כן, משרדנו מספק חוות דעת מקצועיות לעורכי דין בנושאי חיוב/פטור מכתובה, מרוץ סמכויות, וסוגיות מורכבות בגירושין ודיני ממונות."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "באילו אזורים במרכז ניתן לקבל שירות וסיוע משפטי?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "השירות ניתן בבתי הדין הרבניים באזור המרכז (תל אביב, פתח תקווה, נתניה) וכן בפגישות ייעוץ פרונטליות או מקוונות לעורכי דין בכל רחבי גוש דן והמרכז."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+    
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;500;700;900&family=Heebo:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS & AOS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Heebo', 'sans-serif'],
+                        serif: ['Frank Ruhl Libre', 'serif'],
+                    },
+                    colors: {
+                        gold: {
+                            100: '#fcf6ba', 300: '#e5d5b1', 400: '#d1a056', 
+                            500: '#bf953f', 600: '#b38728', 900: '#4a3610'
+                        },
+                        onyx: { 800: '#1a1d23', 900: '#0f1115', 950: '#07080a' }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'ken-burns': 'kenBurns 20s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-15px)' },
+                        },
+                        kenBurns: {
+                            '0%': { transform: 'scale(1)' },
+                            '100%': { transform: 'scale(1.1)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root { 
+            --gold-grad: linear-gradient(135deg, #fcf6ba 0%, #bf953f 50%, #b38728 100%);
+            --dark-glass: rgba(15, 17, 21, 0.7);
+        }
+
+        html { scroll-padding-top: 80px; }
+        body { background-color: #07080a; color: #fdfbf7; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+
+        /* Preloader */
+        #preloader { position: fixed; inset: 0; background: #07080a; z-index: 99999; display: flex; flex-direction: column; justify-content: center; align-items: center; transition: opacity 0.8s ease; }
+        .preloader-hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+
+        .gold-foil { background: var(--gold-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-size: 200% auto; animation: shine 6s linear infinite; }
+        @keyframes shine { to { background-position: 200% center; } }
+
+        .premium-card { background: var(--dark-glass); backdrop-filter: blur(20px); border: 1px solid rgba(191, 149, 63, 0.1); transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1); }
+        .premium-card:hover { border-color: rgba(191, 149, 63, 0.4); transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+
+        .elite-input { width: 100%; background: transparent; border: none; border-bottom: 1px solid rgba(255,255,255,0.2); color: white; padding: 0.8rem 0; transition: all 0.3s ease; }
+        .elite-input:focus { outline: none; border-bottom-color: #bf953f; }
+
+        .dark-map { filter: invert(90%) hue-rotate(180deg) brightness(1.1) contrast(1.2) grayscale(30%); }
+        
+        #scroll-progress { position: fixed; top: 0; left: 0; width: 0%; height: 3px; background: var(--gold-grad); z-index: 10000; }
+
+        .b2b-gradient { background: linear-gradient(45deg, rgba(191, 149, 63, 0.05) 0%, rgba(15, 17, 21, 0) 100%); }
+    </style>
+</head>
+
+<body class="relative antialiased">
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+        <div class="font-serif text-4xl text-white gold-foil mb-4 tracking-wider">אלדר לוי</div>
+        <div class="h-[1px] w-24 bg-gold-500/50 relative overflow-hidden">
+            <div class="absolute inset-0 bg-gold-400 w-1/2 animate-[pulse-slow_1s_infinite]"></div>
+        </div>
+    </div>
+
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Header Navigation -->
+    <header id="nav" class="fixed top-0 w-full z-[5000] py-5 px-6 lg:px-16 transition-all duration-500 bg-onyx-950/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="group flex flex-col" aria-label="דף הבית">
+                <span class="font-serif text-2xl md:text-3xl font-black gold-foil">הרב אלדר לוי</span>
+                <span class="text-[9px] text-white/40 tracking-[0.2em] font-bold">RABBINICAL LAW</span>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-8" aria-label="תפריט ראשי">
+                <a href="#about" class="text-[11px] font-bold uppercase tracking-widest text-white/70 hover:text-gold-400 transition-colors">אודות</a>
+                <a href="#specialties" class="text-[11px] font-bold uppercase tracking-widest text-white/70 hover:text-gold-400 transition-colors">התמחויות</a>
+                <a href="#lawyers" class="text-[11px] font-bold uppercase tracking-widest text-gold-400 border-b border-gold-400/30 pb-1">לעורכי דין</a>
+                <a href="#cases" class="text-[11px] font-bold uppercase tracking-widest text-white/70 hover:text-gold-400 transition-colors">הצלחות</a>
+                <a href="#contact" class="bg-gold-500 text-onyx-950 px-6 py-2 rounded-sm text-[11px] font-black hover:bg-gold-400 transition-all">צור קשר</a>
+            </nav>
+
+            <button id="mobile-toggle" class="lg:hidden text-gold-500" aria-label="תפריט">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 px-6 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-[url('https://plus.unsplash.com/premium_photo-1698084059560-9a53de7b816b?q=80&w=811&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] bg-cover bg-center opacity-10 animate-ken-burns"></div>
+            <div class="absolute inset-0 bg-gradient-to-b from-onyx-950 via-transparent to-onyx-950"></div>
+        </div>
+        
+        <div class="container mx-auto max-w-7xl relative z-10" data-aos="fade-up">
+            <div class="max-w-3xl">
+                <h1 class="font-serif text-5xl md:text-8xl font-light text-white mb-6 leading-tight">
+                    ניצחון בבית הדין <br> מתחיל <span class="gold-foil italic">באסטרטגיה.</span>
+                </h1>
+                <p class="text-slate-300 text-lg md:text-xl font-light leading-relaxed mb-10 max-w-xl">
+                    ייצוג משפטי-הלכתי בסטנדרט דיינות. ליווי לקוחות פרטיים ומעטפת אסטרטגית לעורכי דין המעוניינים למקסם תוצאות בערכאה הרבנית.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="bg-gold-500 text-onyx-950 px-10 py-5 font-black text-sm uppercase tracking-widest hover:bg-gold-400 transition-all text-center">פגישת ייעוץ</a>
+                    <a href="#lawyers" class="border border-gold-500/50 text-gold-500 px-10 py-5 font-bold text-sm uppercase tracking-widest hover:bg-gold-500/10 transition-all text-center">פורטל עורכי דין</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6">
+        <div class="container mx-auto max-w-7xl grid lg:grid-cols-2 gap-16 items-center">
+            <div class="relative group" data-aos="fade-left">
+                <div class="absolute -inset-4 border border-gold-500/10 rounded-lg group-hover:inset-0 transition-all duration-700"></div>
+                <img src="https://lh3.googleusercontent.com/d/1jsZzClwy3vWfrDE2Bu260lzWXucQ7YYk" alt="הרב אלדר לוי - דיין וטוען רבני" class="w-full rounded-lg shadow-2xl relative z-10 contrast-110 saturate-110">
+                <div class="absolute -bottom-6 -right-6 bg-onyx-900 border-r-4 border-gold-500 p-6 z-20">
+                    <span class="text-white font-serif text-2xl block">דיין מוסמך</span>
+                    <span class="text-gold-500 text-[10px] uppercase font-bold tracking-widest">Official Certification</span>
+                </div>
+            </div>
+            <div data-aos="fade-right">
+                <h2 class="font-serif text-4xl md:text-6xl text-white mb-8">השפה <span class="gold-foil">ההלכתית</span> היא הכוח שלכם</h2>
+                <p class="text-slate-300 text-lg font-light leading-relaxed mb-6">
+                    בבית הדין הרבני, החוק היבש הוא רק קצה הקרחון. כדי לנצח, יש לשלוט במבוכי ההלכה, ב"מנהג המקום" ובדינמיקה שבין הדיינים. כדיין מוסמך, אני מעניק לכם את היכולת "לקרוא את המגרש" מנקודת מבטו של השופט.
+                </p>
+                <ul class="space-y-4 text-white/80">
+                    <li class="flex items-center gap-3"><span class="text-gold-500">◆</span> הסמכה לדיינות מטעם הרבנות הראשית</li>
+                    <li class="flex items-center gap-3"><span class="text-gold-500">◆</span> מומחיות במיקסום כתובה ומזונות</li>
+                    <li class="flex items-center gap-3"><span class="text-gold-500">◆</span> ניסיון בתיקי ליטיגציה מורכבים</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Grid -->
+    <section id="specialties" class="py-24 bg-onyx-900/30">
+        <div class="container mx-auto max-w-7xl px-6">
+            <h2 class="font-serif text-4xl text-center text-white mb-16">תחומי ליבה</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="premium-card p-10 rounded-xl" data-aos="fade-up">
+                    <h3 class="font-serif text-2xl text-gold-400 mb-4">דיני אישות</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">גירושין, שלום בית, כתובה והסדרי שהות. ניהול התיק ברגישות ובנחישות הלכתית.</p>
+                </div>
+                <div class="premium-card p-10 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="font-serif text-2xl text-gold-400 mb-4">ממונות ובוררות</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">סכסוכים עסקיים וירושות על פי דין תורה. פתרונות מחייבים ודיסקרטיים מחוץ לכתלי הערכאות.</p>
+                </div>
+                <div class="premium-card p-10 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="font-serif text-2xl text-gold-400 mb-4">ייעוץ מומחה</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">כתיבת חוות דעת הלכתיות לבתי משפט ולעורכי דין לביסוס טענות הלכתיות מורכבות.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lawyer Partnerships (B2B) -->
+    <section id="lawyers" class="py-24 px-6 b2b-gradient border-y border-gold-500/10 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-gold-600/5 blur-[100px] pointer-events-none"></div>
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-8" data-aos="fade-left">
+                    <span class="text-gold-500 font-black text-[10px] uppercase tracking-[0.3em] mb-4 block">Strategic Partnership for Attorneys</span>
+                    <h2 class="font-serif text-4xl md:text-5xl text-white mb-6">מעטפת אסטרטגית <br> <span class="gold-foil italic">לעורכי דין לענייני משפחה</span></h2>
+                    <p class="text-slate-300 text-lg font-light leading-relaxed mb-8 max-w-2xl">
+                        עורכי דין רבים נתקלים ב"חומה" בבית הדין הרבני עקב חוסר היכרות עם דקויות ההלכה. אני מציע שיתוף פעולה מקצועי המאפשר לכם להמשיך להוביל את התיק, תוך קבלת "תחמושת" הלכתית וליווי צמוד באולם הדיונים.
+                    </p>
+                    
+                    <div class="grid sm:grid-cols-2 gap-6 mb-10">
+                        <div class="flex gap-4 items-start">
+                            <div class="w-10 h-10 rounded bg-gold-500/10 flex items-center justify-center flex-shrink-0 text-gold-500">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-sm mb-1">חוות דעת דיין</h4>
+                                <p class="text-slate-400 text-xs leading-relaxed">ביסוס טענות הלכתיות בכתבי טענות בסטנדרט אקדמי-הלכתי.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <div class="w-10 h-10 rounded bg-gold-500/10 flex items-center justify-center flex-shrink-0 text-gold-500">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-sm mb-1">ליווי אקטיבי בדיון</h4>
+                                <p class="text-slate-400 text-xs leading-relaxed">נוכחות פיזית בבית הדין להעלאת טענות מקצועיות בזמן אמת.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-4" data-aos="fade-right">
+                    <div class="premium-card p-8 rounded-2xl border-gold-500/30 relative">
+                        <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gold-500 text-onyx-950 px-4 py-1 text-[10px] font-black uppercase tracking-widest rounded-full">
+                            Lawyer-to-Lawyer
+                        </div>
+                        <h3 class="text-white font-serif text-2xl text-center mb-6">ערוץ תקשורת ישיר</h3>
+                        <p class="text-slate-400 text-xs text-center mb-8">השאירו פרטים ליצירת שיתוף פעולה מקצועי ודיסקרטי בתיק ספציפי או כליווי קבוע.</p>
+                        <form class="space-y-4">
+                            <input type="text" placeholder="שם מלא / שם משרד" class="elite-input text-sm">
+                            <input type="tel" placeholder="טלפון ישיר" class="elite-input text-sm">
+                            <button type="button" onclick="alert('פנייתך התקבלה בערוץ עורכי הדין.')" class="w-full bg-gold-500 text-onyx-950 py-4 font-black text-xs uppercase tracking-widest hover:bg-gold-400 transition-all mt-4">תיאום שיחת עמיתים</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases" class="py-24 px-6">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="font-serif text-4xl text-white mb-16 text-center">הצלחות בראי ההלכה</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="premium-card p-8 rounded-xl" data-aos="fade-up">
+                    <span class="text-gold-500 text-[10px] font-bold uppercase tracking-widest mb-2 block">Case Study #01</span>
+                    <h3 class="text-white font-serif text-2xl mb-4">זכייה בכתובה במקרה "מורדת"</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">באמצעות הוכחת כשלים בתהליך ההתראה ההלכתי, הצלחנו לשמר זכאות מלאה לכתובה עבור לקוחה שטענו נגדה לאובדן זכויות.</p>
+                </div>
+                <div class="premium-card p-8 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <span class="text-gold-500 text-[10px] font-bold uppercase tracking-widest mb-2 block">Case Study #02</span>
+                    <h3 class="text-white font-serif text-2xl mb-4">ביטול פסק בוררות מוטה</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">ניהול הליך מורכב להוכחת "טעות בדבר משנה" בבוררות זבל"א, שהוביל לביטול הפסיקה ולדיון מחודש בהרכב דיינים ניטרלי.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Elegant Urgent Consultation Callout (No Calculators/Wizards) -->
+        <section id="consultation-callout" class="py-16 md:py-24 bg-dark relative overflow-hidden">
+            <div class="container mx-auto px-4 md:px-6 max-w-4xl">
+                <div class="glass p-8 sm:p-12 rounded-[2rem] md:rounded-[3rem] border-gold/40 relative overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] bg-[#0c0c0c]">
+                    <div class="absolute top-0 right-0 w-24 h-24 md:w-40 md:h-40 bg-gold/5 rounded-bl-full pointer-events-none z-0" aria-hidden="true"></div>
+                    
+                    <div class="relative z-10 text-center">
+                        <span class="text-gold font-bold tracking-[0.15em] uppercase text-xs md:text-sm mb-4 block">הזדמנות להערכה מקצועית</span>
+                        <h2 class="text-3xl md:text-4xl font-black mb-4 heebo-font text-white">פגישת אבחון ואסטרטגיה לתיק שלך</h2>
+                        <p class="text-white/85 text-sm md:text-base max-w-2xl mx-auto leading-relaxed mb-8">
+                            בדיונים בבתי הדין הרבניים, הכנה מוקדמת וגיבוש טיעונים הלכתיים נכונים הם שעושים את ההבדל בין הצלחה לכישלון. אל תשאיר את עתידך ורכושך ליד המקרה.
+                        </p>
+                        
+                        <div class="grid sm:grid-cols-3 gap-4 max-w-3xl mx-auto text-right mb-8">
+                            <div class="bg-dark/50 border border-gold/10 p-4 rounded-xl">
+                                <div class="text-gold text-lg mb-1"><i class="fas fa-lock"></i> חיסיון מלא</div>
+                                <p class="text-white/60 text-xs leading-relaxed">דיסקרטיות מוחלטת מובטחת כהלכה לכל שלב בתיק.</p>
+                            </div>
+                            <div class="bg-dark/50 border border-gold/10 p-4 rounded-xl">
+                                <div class="text-gold text-lg mb-1"><i class="fas fa-check-circle"></i> מיקוד מהיר</div>
+                                <p class="text-white/60 text-xs leading-relaxed">ניתוח מהיר של עילות הגירושין והשפעת הכתובה.</p>
+                            </div>
+                            <div class="bg-dark/50 border border-gold/10 p-4 rounded-xl">
+                                <div class="text-gold text-lg mb-1"><i class="fas fa-bullseye"></i> תוכנית עבודה</div>
+                                <p class="text-white/60 text-xs leading-relaxed">שרטוט אסטרטגי של הצעד הבא מול ערכאות השפיטה.</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <a href="#contact" class="shimmer-btn gold-gradient text-dark px-10 py-4 rounded-xl font-black shadow-[0_10px_25px_rgba(212,175,55,0.4)] focus:ring-2 focus:ring-white inline-block text-sm md:text-base transition-all">
+                                לתיאום פגישה מהירה וסודית <i class="fas fa-chevron-down mr-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div id="contact-form-anchor"></div>
+    </main>
+
+    <!-- Footer & Contact Form -->
+    <footer id="contact" class="bg-[#050505] pt-16 md:pt-20 pb-8 md:pb-10 border-t border-gold/30 overflow-hidden relative">
+        <div class="absolute bottom-0 right-1/4 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-gold/5 blur-[120px] md:blur-[180px] rounded-full pointer-events-none" aria-hidden="true"></div>
+
+        <div class="container mx-auto px-4 md:px-6 relative z-10">
+            <div class="glass p-6 md:p-10 lg:p-14 rounded-[2rem] md:rounded-[3rem] border-gold/40 mb-16 md:mb-20 max-w-5xl mx-auto shadow-[0_30px_70px_rgba(0,0,0,0.8)] bg-gradient-to-br from-[#111] to-dark">
+                <div class="grid lg:grid-cols-2 gap-10 lg:gap-20 items-center">
+                    <div class="text-center lg:text-right">
+                        <div class="inline-flex items-center justify-center lg:justify-start gap-2 text-gold text-[10px] md:text-xs font-bold mb-4 md:mb-6 bg-gold/10 px-4 py-1.5 rounded-full border border-gold/30 shadow-sm mx-auto lg:mx-0">
+                            <i class="fas fa-lock text-gold" aria-hidden="true"></i> סודיות מלאה מובטחת כהלכה
+                        </div>
+                        <h2 class="text-3xl md:text-4xl lg:text-5xl font-black mb-4 md:mb-6 heebo-font text-white leading-tight">נשמח להקשיב & <br class="hidden sm:block">לייעץ ולסייע</h2>
+                        <p class="text-white/80 mb-8 md:mb-10 text-sm md:text-lg leading-relaxed">פגישת ייעוץ ראשונית יכולה לשנות את פני התיק כולו. השאירו פרטים ונחזור אליכם לשיחה דיסקרטית וללא התחייבות.</p>
+                        
+                        <div class="space-y-4 md:space-y-6 flex flex-col items-center lg:items-start">
+                            <a href="tel:0528219928" class="flex items-center gap-4 md:gap-5 text-lg md:text-xl font-bold text-white hover:text-gold transition-colors w-fit group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-lg md:pr-2">
+                                <div class="w-12 h-12 md:w-14 md:h-14 rounded-full bg-gold/15 flex items-center justify-center text-gold group-hover-effect border border-gold/30 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                                    <i class="fas fa-phone-alt text-lg md:text-xl" aria-hidden="true"></i>
+                                </div>
+                                <span class="dir-ltr text-xl md:text-2xl tracking-wider">052-8219928</span>
+                            </a>
+                            <a href="mailto:tifarteha@gmail.com" class="flex items-center gap-4 md:gap-5 text-base md:text-lg font-light text-white hover:text-gold transition-colors w-fit group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-lg md:pr-2">
+                                <div class="w-12 h-12 md:w-14 md:h-14 rounded-full bg-white/5 flex items-center justify-center text-white/90 group-hover-effect border border-white/10">
+                                    <i class="fas fa-envelope text-lg md:text-xl" aria-hidden="true"></i>
+                                </div>
+                                tifarteha@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <form action="https://formspree.io/f/xlgpwvye" method="POST" class="space-y-4 md:space-y-5 bg-[#0a0a0a]/90 p-6 md:p-8 rounded-[1.5rem] md:rounded-[2rem] border border-gold/20 shadow-[0_10px_30px_rgba(0,0,0,0.5)] relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-full h-1.5 gold-gradient" aria-hidden="true"></div>
+                        <h3 class="text-lg md:text-xl font-bold mb-4 md:mb-6 text-center text-white">פנייה ישירה</h3>
+                        
+                        <div>
+                            <label for="name" class="sr-only">שם מלא</label>
+                            <input type="text" id="name" name="name" placeholder="שם מלא (ניתן בראשי תיבות)" required class="input-glow w-full bg-dark/50 border border-white/20 rounded-xl px-4 py-3 md:px-5 md:py-4 text-white focus:border-gold outline-none transition-all placeholder:text-white/40 min-h-[44px]">
+                        </div>
+                        <div>
+                            <label for="phone" class="sr-only">מספר טלפון</label>
+                            <input type="tel" id="phone" name="phone" placeholder="מספר טלפון לחזרה" required class="input-glow w-full bg-dark/50 border border-white/20 rounded-xl px-4 py-3 md:px-5 md:py-4 text-white focus:border-gold outline-none transition-all placeholder:text-white/40 min-h-[44px] dir-rtl">
+                        </div>
+                        <div>
+                            <label for="email" class="sr-only">אימייל לחזרה</label>
+                            <input type="email" id="email" name="email" placeholder="אימייל לחזרה" required class="input-glow w-full bg-dark/50 border border-white/20 rounded-xl px-4 py-3 md:px-5 md:py-4 text-white focus:border-gold outline-none transition-all placeholder:text-white/40 min-h-[44px] dir-rtl">
+                        </div>
+                        <div>
+                            <label for="message" class="sr-only">נושא הפנייה</label>
+                            <textarea id="message" name="message" placeholder="תאור קצר של המקרה..." rows="3" class="input-glow w-full bg-dark/50 border border-white/20 rounded-xl px-4 py-3 md:px-5 md:py-4 text-white focus:border-gold outline-none transition-all placeholder:text-white/40 min-h-[44px] resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full gold-gradient py-3 md:py-4 rounded-xl text-dark font-black text-base md:text-lg hover:shadow-[0_0_25px_rgba(212,175,55,0.6)] group-hover-effect transition-all flex items-center justify-center gap-2 md:gap-3 mt-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white min-h-[44px]">
+                            לתיאום פגישה <i class="fas fa-paper-plane text-xs md:text-sm" aria-hidden="true"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/5 bg-onyx-950 text-center">
+        <div class="max-w-7xl mx-auto">
+            <div class="font-serif text-3xl text-white mb-2">אלדר לוי</div>
+            <p class="text-gold-500 text-[10px] font-black tracking-widest uppercase mb-8">Ddayan & Rabbinical Advocate</p>
+            <p class="text-[10px] text-white/20 uppercase tracking-widest">&copy; <span id="year"></span> ELDAR LEVI. Professional Strategic Representation.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Safety check for Preloader
+            const preloader = document.getElementById('preloader');
+            if (preloader) {
+                setTimeout(() => { 
+                    preloader.classList.add('preloader-hidden'); 
+                }, 800);
+            }
+
+            // Safety check for Year element
+            const yearEl = document.getElementById('year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+
+            // AOS Initialization
+            if (window.AOS) {
+                AOS.init({ duration: 1000, once: true, offset: 50 });
+            }
+
+            // Scroll Progress Implementation with Safety Check
+            window.addEventListener('scroll', () => {
+                const progress = document.getElementById('scroll-progress');
+                if (progress) {
+                    const winScroll = document.documentElement.scrollTop;
+                    const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                    if (height > 0) {
+                        progress.style.width = (winScroll / height * 100) + "%";
+                    }
+                }
+            });
+
+            // Mobile Toggle Safety Check
+            const toggle = document.getElementById('mobile-toggle');
+            if (toggle) {
+                toggle.addEventListener('click', () => {
+                    alert('תפריט הניווט נגיש דרך גלילה ישירה במצב תצוגה זה.');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
